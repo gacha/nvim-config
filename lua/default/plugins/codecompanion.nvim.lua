@@ -46,6 +46,11 @@ return {
               opts = {},
             },
           },
+          opts = {
+            system_prompt = function(ctx)
+              return ctx.default_system_prompt .. "\n\nDo not use slangs, do not use shorthands, speak clearly, no filler phrases, be concise."
+            end,
+          },
         },
         cli = {
           agent = "copilot",
